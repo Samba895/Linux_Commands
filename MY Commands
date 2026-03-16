@@ -1,0 +1,114 @@
+## File and Directory commands
+
+pwd - show current directory
+ls - list files and directories
+ls -l  - Detailed file list and directories list
+ls -a - hidden files
+cd (directory_name) - change directory
+cd .. - parent directory(one level above)
+cd ../.. -move two levels up(towards parent directory)
+cd - direct parent directory
+cd- - back to recent directory
+
+mkdir - create directory 
+rmdir - remove empty directory
+rm -rf - remove content directory
+
+touch file_name - create empty file
+cat>filename  - create content file
+vi filename - create content file (1_Go to insert mode using press(i,a,o). 2_Add content . 3_press (ESC). 4_press(:wq) for save and quite.
+
+cat filename - display file content
+cat>existed filename add new content and overide existed content
+cat>>existed filename add new content without overide existing content
+cat file1 file2 > new file - combine file1 and file2
+cat -n filename - show line numbers with file content
+cat file1 file2 -view both files content at ones
+
+who -it shows who connected to the server
+whoami -it shows current logged-in user name
+man command_name -manual it display details of command
+tac file_name -it is reverse to cat command,it display content reverse order,first line will become last line and vise versa
+rev filename -each line content will be reverse
+wc filename - word count,it display total lines,words,characters
+wc -l -display total lines
+wc -w -display total words
+wc -c -display total characters
+cal -to display present month calender
+
+cp - copy one_file to another_file
+mv -rename file name and directory name
+mv -move file location
+
+chmod -change mode(change file,directory permitions)
+ex: chmod ugo+rwx file name
+    chmod 777 filename
+
+cat /etc/passwd - display user account information
+sudo useradd username  -to add new user
+sudo passwd username -to set password to user
+sudo userdel username -to delate user
+sudo groupadd groupname -to add new group
+sudo groupdel groupname -to delete group
+
+chown -change file ownership
+ex:  sudo chown username filename --change user name
+     sudo chown :groupname filename --change group name
+     sudo chown username:groupname filename --change both user and group
+
+## file compression
+zip file1 file2 file3 file4  -ziped the files in one
+unzip file_name - it unzip the total compresed files in zip
+tar -cvf --to tar files
+tar -xvf  --to untar files
+
+## Link files
+ln existing_file  new_file
+ln -s  existing_file new_file
+
+##Software installation
+sudo yum install package_name --to install package
+systemctl start package_name
+systemctl status package_name
+sudo yum remove package_name --to delete package
+
+GREP "required content"  file_name
+grep '^letter' filename
+grep '$letter' filename
+grep '[A-M]' filename
+
+sed 's/existing_word/new_word/g' file_name (replace temporerly)
+sed -i 's/existing_word/new_word/g' file_name (replace permanantly)
+
+sed -n '5p' file_name (print only 5th line)
+sed -n -e '3,9p' file_name (print 3 to 9 between lines only)
+head file_name --print top 10 lines defaulty
+head -n 5 file_name---print top 5 lines only
+tail file_name --print last 10 lines defaulty
+tail -n 5 file_name --print last 5 lines only
+
+wget URL -download any resouce from internet using "URL"
+curl URL -get data from server
+
+ping -check network connectivity of servers between two systems
+ifconfig -to get IP address
+traceroute - show path of packets & show how data travels throuth internet from one pc to another pc
+netstat -show active network connections
+
+##memory commands
+df(disk free) -show used and free space in harddisk/file system
+du(disk usage) -show size of specific file and folder in current directory
+free -show RAM (used,available,total,free) & swap memory
+top - to display LIVE RUNNING PROCESSES+CPU+RAM (Q for quite)
+htop -advance version of top command(Q for quite)
+ps - to show snapshot running processes
+kill - kill processes
+kill -9  --kill prosses forcefully
+less file_name --view content page by page (scroll forward and backword)(Q for quit)
+more file_name --view content page by page (only forward)(Q for quit)
+
+
+
+
+
+
